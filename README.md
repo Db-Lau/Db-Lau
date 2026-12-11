@@ -2,7 +2,7 @@
 
 Currently, I am an instructor in the Data and IT field for Higher Vocational Education institutes (yrkehögskolor) in Sweden. Before this, I have worked as data analyst and data engineer in the industry. 
 
-I am also creating technical contents and contributing to a [Data/IT education Youtube Channel](https://www.youtube.com/@AIgineer) with 1,000+ subscribers. 
+I am also creating technical contents and contributing to a [Data/IT education Youtube Channel](https://www.youtube.com/@kokchun/videos) with 1,500+ subscribers. 
 
 Here are the open-source repositories of some courses that I have developed:
 
